@@ -1,4 +1,4 @@
-# Loan Approval Exploratory Data Analysis | Jupyter Notebook
+# Loan Status Prediction | ML Web App
 
 ## Project Overview
 
