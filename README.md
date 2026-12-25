@@ -137,6 +137,3 @@ Data Analytics Enthusiast | SQL • Python • Power BI • Excel
 ![Approved Prediction 2](Screenshots/app_approved_2.png)
 ![Rejected Prediction 1](Screenshots/app_rejected_1.png)
 ![Rejected Prediction 2](Screenshots/app_rejected_2.png)
-![Correlation Heatmap](screenshots/correlation_matrix.png)
-![Features vs Loan Status 1](screenshots/features_vs_loan_status_1.png)
-![Features vs Loan Status 2](screenshots/features_vs_loan_status_2.png)
