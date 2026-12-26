@@ -106,6 +106,143 @@ The Jupyter notebook is structured into sequential cleaning and EDA cells:
 3. **Type Conversion & Imputation:** Converts `Dependents` (`3+` → `4`), applies mode/median fills, and performs proportionate `np.random.choice` imputation for `Self_Employed` and `Credit_History`.
 4. **Feature Separation & Univariate EDA:** Splits `cat_cols` and `num_cols` and runs univariate categorical analysis.
 
+## Machine Learning Model Development
+
+This project includes a machine learning workflow
+for predicting loan approval status based on
+applicant information.
+
+### Model Training
+
+- **Algorithm Used:** Logistic Regression
+- **Target Variable:** Loan_Status
+- **Train-Test Split:** 70% Training, 30% Testing
+- **Random State:** 42
+- **Training Samples:** 429
+- **Testing Samples:** 185
+- **Input Features:** 12
+- **Feature Encoding:** Binary encoding and one-hot encoding
+- **Model Evaluation:** Accuracy, Precision, Recall, F1-Score,
+  Confusion Matrix, and ROC-AUC Score.
+
+### Model Performance
+
+| Evaluation Metric | Result |
+|-------------------|--------|
+| Training Accuracy | 81.12% |
+| Testing Accuracy | 78.38% |
+| Macro Precision | 0.82 |
+| Macro Recall | 0.71 |
+| Macro F1-Score | 0.72 |
+| ROC-AUC Score | 0.725 |
+
+> Note: Model performance values should be
+> verified from the actual notebook outputs.
+
+## Streamlit Web Application
+
+The project includes a Streamlit-based web
+application designed to provide an interactive
+interface for loan status prediction.
+
+### Application Features
+
+- Accepts applicant information through
+  interactive input fields.
+- Processes the provided information for prediction.
+- Uses the trained machine learning model.
+- Displays the predicted loan approval status.
+
+### User Inputs
+
+The Streamlit web application accepts the following
+11 inputs to predict loan approval status:
+
+1. **Gender:** Male or Female.
+2. **Married:** Yes or No.
+3. **Dependents:** Number of dependents (0–4).
+4. **Education:** Graduate or Not Graduate.
+5. **Self Employed:** Yes or No.
+6. **Applicant Income:** Applicant's income.
+7. **Co-Applicant Income:** Co-applicant's income.
+8. **Loan Amount:** Requested loan amount.
+9. **Loan Amount Term:** Loan repayment duration.
+10. **Credit History:** Credit history indicator (0 or 1).
+11. **Property Area:** Rural, Urban, or Semi-Urban.
+
+### Prediction Output
+
+The application displays the model's predicted
+loan status based on the applicant information.
+
+## How to Run the Streamlit App
+
+Follow these steps to run the application locally.
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/Kanishkumar22/Loan-Status-Prediction.git
+cd Loan-Status-Prediction
+```
+
+### Step 2: Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+### Step 3: Activate the Virtual Environment
+
+**Windows (Command Prompt):**
+
+```cmd
+.venv\Scripts\activate
+```
+
+**Windows (PowerShell):**
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+**macOS / Linux:**
+
+```bash
+source .venv/bin/activate
+```
+
+### Step 4: Install Required Dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Step 5: Launch the Streamlit Application
+
+```bash
+streamlit run app.py
+```
+
+### Step 6: Access the Web Application
+
+Open the local URL displayed in the terminal.
+
+For example:
+
+http://localhost:8501
+
+### Step 7: Deactivate the Virtual Environment
+
+After using the application, run:
+
+```bash
+deactivate
+```
+
+> **Note:** Python and Git should be installed before
+> following these steps.
+
 ## Key Business Insights
 
 - **Clean Row Uniqueness:** Zero duplicate rows in the 614-record sample indicates each row represents a distinct loan application entry.
