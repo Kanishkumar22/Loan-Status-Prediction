@@ -4,8 +4,13 @@ import pandas as pd
 import pickle
 
 
-model = pickle.load(open('loan_status_pred_lr_21Dec.pkl','rb'))
+from pathlib import Path
 
+MODEL_PATH = Path(__file__).resolve().parent.parent / "Models" / "loan_status_pred_lr_21Dec.pkl"
+
+with open(MODEL_PATH, "rb") as file:
+    model = pickle.load(file)
+    
 st.title('Loan Status Prediction Web App')
 st.write('Fill the details below to generate the predection')
 
