@@ -221,7 +221,7 @@ python -m pip install -r requirements.txt
 ### Step 5: Launch the Streamlit Application
 
 ```bash
-streamlit run app.py
+streamlit run App/app.py
 ```
 
 ### Step 6: Access the Web Application
